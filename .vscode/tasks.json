@@ -1,0 +1,39 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "type": "cppbuild",
+            "label": "Compilar deque circular (SDL3)",
+            "command": "C:\\mingw64\\bin\\gcc.exe",
+            "args": [
+                "-fdiagnostics-color=always",
+                "-g",
+                "${workspaceFolder}\\main\\main.c",
+                "${workspaceFolder}\\main\\animacao.c",
+                "${workspaceFolder}\\main\\desenho.c",
+                "${workspaceFolder}\\TADs\\deque.c",
+                "-o",
+                "${workspaceFolder}\\deque_circular.exe",
+                "-I",
+                "${workspaceFolder}\\TADs",
+                "-I",
+                "C:/SDL_libs/SDL3-3.2.20/include",
+                "-L",
+                "C:/SDL_libs/SDL3-3.2.20/lib/x64",
+                "-lSDL3",
+                "-lm"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
+            "problemMatcher": [
+                "$gcc"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "detail": "AJUSTE: caminho do gcc.exe (command) e os caminhos -I e -L do SDL3"
+        }
+    ]
+}

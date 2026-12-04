@@ -1,0 +1,22 @@
+{
+    "configurations": [
+        {
+            "name": "SDL3_config",
+            "includePath": [
+                "${workspaceFolder}/**",
+                "${workspaceFolder}/TADs",
+                "${workspaceFolder}/main",
+                "C:/SDL_libs/SDL3-3.2.20/include/**"
+            ],
+            "defines": [
+                "_DEBUG",
+                "UNICODE",
+                "_UNICODE"
+            ],
+            "compilerPath": "C:/mingw64/bin/gcc.exe",
+            "cStandard": "c99",
+            "intelliSenseMode": "windows-gcc-x64"
+        }
+    ],
+    "version": 4
+}
